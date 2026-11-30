@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<plugins><pyqgis_plugin name="UTEC Layer Tools" version="2.1"><version>2.1</version><changelog>
+<plugins><pyqgis_plugin name="UTEC Layer Tools" version="2.2"><version>2.2</version><changelog>
 
 Version 2.2:
 - 🤏 diverse kleine Verbesserungen am Code und in den Menus
